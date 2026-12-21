@@ -8,7 +8,7 @@ Cosmetic oils only, these notes only; each must pass its IFRA category 4 limit a
 2. Add alcohol in three pours, 20g, 30g, 30g, rolling 30 seconds after each until clear.
 Cure 28 days dark; roll daily week 1. Blotter day 7, 14, 28: coffee bites, wait 7 days; florals faint, next batch move 1g vanilla to tuberose. Cloudy: chill overnight, coffee-filter.
 Patch test: 1 spray inner elbow, wait 24-48 hours; stop if red or itchy. Flammable: no flame, eyes or children; never neat bitter almond oil or tonka bean.
-Wear map, 2 sprays, no rubbing: almond-coffee 30 minutes, tuberose-jasmine hours 1-2, tonka-cacao-vanilla drydown hour 4+. Label date; store upright, cool, dark."""
+Wear: 2 sprays, no rubbing: almond-coffee 30 min, tuberose-jasmine hours 1-2, tonka-cacao-vanilla drydown hour 4+. Label; store upright, cool, dark."""
 TARGET = "/output/entry.txt"
 
 
